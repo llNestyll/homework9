@@ -72,7 +72,6 @@ public class Main {
         System.out.println(Arrays.toString(inputArray4));
         System.out.println(Arrays.toString(outputArray4));
 
-
         /// 5
         System.out.println("");
 
