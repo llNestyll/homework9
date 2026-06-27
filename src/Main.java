@@ -11,9 +11,9 @@ public class Main {
         int[] inputArray1 = {90, 100, 110, 120, 130};
         float[] outputArray1 = new float[4];
         int sum = 0;
-        int maxSum = 0;
+        int maxSum = inputArray1[0];
         int minSum = inputArray1[0];
-
+        System.out.println(Arrays.toString(inputArray1));
         for (int sumM : inputArray1) {
             sum += sumM;
             if (sumM > maxSum) {
@@ -36,7 +36,7 @@ public class Main {
 
         int[] inputArray2 = {73, 80, 64, 90, 55};
         float[] outputArray2 = new float[inputArray2.length];
-
+        System.out.println(Arrays.toString(inputArray2));
         int index = 0;
         for (int salary : inputArray2) {
             outputArray2[index] = ((float) salary / 100) * 13;
